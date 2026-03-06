@@ -1,16 +1,15 @@
-## Hi there 👋
+# README
 
-<!--
-**Lakshanmiyunaka/Lakshanmiyunaka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Personal Information
 
-Here are some ideas to get you started:
+**Name:** Lakshan Miyunaka  
+**Age:** 21  
+**Major:** Software Engineering  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+Hello! My name is Lakshan Miyunaka. I am 21 years old and currently studying Software Engineering. I am interested in learning programming, software development, and new technologies in the IT field.
+
+## Goals
+- Improve programming skills
+- Learn modern software development practices
+- Build useful software applications
