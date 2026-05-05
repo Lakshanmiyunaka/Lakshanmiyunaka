@@ -48,9 +48,9 @@ Passionate about designing user-friendly, modern, and visually engaging digital 
 
 # 📫 Contact Me
 
-- 📧 Email:chanupadewmith5678@gmail.com
+- 📧 Email:miyunakalakshan@gmail.com
 - 🌐 Portfolio: coming soon  
-- 💻 GitHub: https://github.com/chanupadewmith
+- 💻 GitHub:
 
 ---
 
